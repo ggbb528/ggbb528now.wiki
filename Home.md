@@ -27,7 +27,6 @@
   2. 將右上方的開法人員模式打開
   3. 點選載入未封裝項目
   4. 選擇 **ggbb528now/build** 
-   
+
 * 打包套件 `npm run build`
 執行指令後再把 **build** 資料夾打包成 .zip 檔就可以上傳到 chrome 線上應用程式商店  >> [Chrome開發人員Dashboard](https://chrome.google.com/webstore/developer/dashboard)
-
