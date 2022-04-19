@@ -15,6 +15,15 @@
    npm install
    ```
 
+## 環境變數設置
+
+- 在專案根目錄新增一個 `.env` 檔案, 把 Twitch API 相關的變數填入其中
+  ```env
+  TWITCH_CLIENT_ID=<<Twitch申請的APP Client ID>>
+  TWITCH_CLIENT_SECRET=<<Twitch申請的APP Client Secret>>
+  ```
+  <img src="img/4_env_files.png" alt="drawing" width="200"/>
+
 ## 基本說明
 
 1. 此 Chrome 擴充套件根據 [Chrome Extension CLI](https://github.com/dutiyesh/chrome-extension-cli) 創建基本樣板後去修改
